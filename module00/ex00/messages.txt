@@ -1,0 +1,86 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt:
+write me an email for my boss
+
+- Result:
+ChatGPT asked me what the email should be about and gave several examples, such as requesting leave, asking for a meeting, or giving a work update. It needed more information to write a specific email.
+
+- Improved prompt:
+I am a project manager at Lumio, a 40-person company that makes lamps and light fittings. My manager is Marek.
+
+Our company is moving its headquarters from Light City to Magrathea in 5 weeks.
+
+Write a professional and friendly email to Marek asking about the exact moving date, employee preparations, covered expenses, and travel or accommodation support.
+
+- Result:
+ChatGPT generated a professional email addressed to Marek. It asked about the exact relocation date, employee preparations, covered moving expenses, and accommodation or travel support.
+
+- What made the difference:
+The improved prompt provided background information, explained the purpose of the email, identified the recipient, and specified the questions to include.
+
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt:
+dinner idea
+
+- Result:
+ChatGPT suggested several dinner options, including chicken pasta, shawarma bowls, quesadillas, kofta, burgers, and salmon. However, it did not consider my family size, children's preferences, or available preparation time.
+
+- Improved prompt:
+I live with my partner and our two children, aged 9 and 6. We are a family of four.
+
+We are preparing to move from Light City to Magrathea in five weeks, so we are busy packing boxes.
+
+Suggest one easy and delicious dinner for my family tonight.
+
+We enjoy chicken, rice, pasta, and traditional Middle Eastern food. The children prefer simple meals that are not too spicy.
+
+The meal must:
+- Serve 4 people.
+- Take no more than 30 minutes to prepare.
+- Use affordable and easy-to-find ingredients.
+- Require minimal cleaning and preparation.
+
+Give me the recipe, ingredients with quantities, and preparation steps.
+
+- Result:
+ChatGPT recommended a one-pot Middle Eastern chicken and rice meal for four people. It provided the ingredients, quantities, preparation steps, and estimated cooking time of 25–30 minutes. The recipe was affordable, mild for children, and required minimal cleaning.
+
+- What made the difference:
+The improved prompt included my family size, children's ages and preferences, moving situation, budget considerations, and preparation time.
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt:
+explain pensions
+
+- Result:
+ChatGPT explained pensions in detail, including how pension funds work, the different types of pensions, and why they are important. However, the explanation was too detailed and included financial terms that might be difficult for a child to understand.
+
+
+- Improved prompt:
+I am a parent living with my partner and our two children, aged 9 and 6.
+
+My 9-year-old child asked me: "Why doesn't grandma work anymore?"
+
+Explain pensions and retirement in a very simple way that a 9-year-old child can understand.
+
+Use:
+- Simple English words.
+- A friendly and reassuring tone.
+- An everyday example involving grandma.
+- A short example showing how people save money while working and receive money when they get older.
+
+Avoid complicated financial terms.
+
+Keep the explanation short and interesting, like a story for a child.
+
+- Result:ChatGPT explained retirement using a simple story about Grandma and Sara. It described how people save money while working and receive a pension when they retire. The explanation used simple words and examples suitable for a 9-year-old child.
+
+- What made the difference:
+The improved prompt provided the child's age, the real-life situation, the goal of the explanation, and clear instructions to use simple language and an everyday example.
+
+
+

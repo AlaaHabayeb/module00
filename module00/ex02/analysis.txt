@@ -1,0 +1,28 @@
+1. NOTICE PERIOD IN THE LEASE
+
+Article 6.1 of the tenancy agreement requires the tenant to give THREE (3) MONTHS' notice.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s): The tenant is moving because their employer, Lumio, is relocating its headquarters from Light City to Magrathea. This is a relocation by the employer.
+- Article(s) of the Housing Code: Article L-213, 2° provides for a reduced notice period of ONE (1) MONTH when the tenant is relocated by their employer. The tenant must state this reason in their notice letter and provide supporting proof when sending it.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today (10 December 7414)
+- Estimated receipt by the landlord: in 3 days (13 December 7414; estimate)
+- Earliest possible departure: in 1 month after receipt, on 13 January 7415
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under Article L-214, the notice period starts on the day the landlord receives the letter, not the day it is sent. Assuming receipt on 13 December 2026, the one-month notice period ends on 13 January 2027. The planned move is in five weeks, on 14 January 7415, so the tenant can leave before the move. Under Article L-215, rent and charges are owed only for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement. The tenant should send the letter by recorded delivery with acknowledgement of receipt and include proof of the employer's relocation.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 — Method of payment | Requires the tenant to pay rent exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 — Late payment | Imposes an automatic penalty of 10% of the rent per week of delay. | Article L-220(b) |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE, an insurer chosen by the landlord. | Article L-220(d) |
+| Article 7.5 — Pets | Completely forbids keeping any pet, without the exception permitted for dangerous species. | Article L-220(c) |
+
+These clauses are deemed unwritten under Article L-220 and have no effect. The rest of the agreement remains applicable.

@@ -1,0 +1,84 @@
+FOOD SPOTTED IN THE FRIDGE
+
+- Eggs
+- Skyr yogurt
+- Plain yogurt
+- Milk
+- Almond milk
+- Cream cheese
+- Different types of cheese
+- Butter or dairy spread
+- Strawberries
+- Grapes
+- Pineapple chunks
+- Apples
+- Oranges
+- Lemons (possibly)
+- Carrots
+- Grated carrots
+- Red bell pepper
+- Green bell pepper
+- Lettuce
+- Leafy greens
+- Tomatoes
+- Cherry tomatoes
+- Sliced ham or cold cuts (package unclear)
+- Prepared salad
+- Pickles
+- Olives or preserved vegetables
+- Ketchup
+- Mustard
+- Mayonnaise
+- Pesto or green sauce
+- Tomato sauce
+- Other jars and spreads with unclear labels
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Vegetable and cheese omelette with fresh salad | 4 | Eggs, bell peppers, tomatoes, lettuce, cheese | 20 min |
+| Day 2 | Creamy tomato and carrot pasta | 4 | Cherry tomatoes, grated carrots, cream cheese, yogurt | 25 min |
+| Day 3 | Chicken and vegetable rice | 5 | Carrots, bell peppers, tomatoes, leafy greens | 30 min |
+| Day 4 | Chickpea and vegetable pita wraps with yogurt sauce | 4 | Lettuce, tomatoes, carrots, yogurt, lemon | 20 min |
+| Day 5 | Mild shakshuka with fresh bread | 4 | Eggs, tomatoes, bell peppers, cheese | 25 min |
+
+SHOPPING LIST
+
+Aisle: Produce
+
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| 1 kg onions | 0.70 |
+| 1 garlic bulb | 0.30 |
+
+Aisle: Meat
+
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| 1 kg plain chicken | 5.00 |
+
+Aisle: Dry Goods
+
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| 500 g pasta | 0.75 |
+| 1 kg rice | 1.50 |
+| 2 cans chickpeas | 1.40 |
+| 2 cans chopped tomatoes | 1.40 |
+
+Aisle: Bakery
+
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| 2 packs pita bread | 1.00 |
+| 1 loaf of bread | 0.75 |
+
+Aisle: Dairy
+
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| 6 eggs | 1.10 |
+
+Total: 13.90 JOD
+
